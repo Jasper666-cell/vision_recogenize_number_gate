@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE configs
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & OS files
+.env
+*.key
+.DS_Store
+Thumbs.db
+
+# Ultralytics / Dataset caches & root pretrained base weights (keep weights/best.pt tracked!)
+*.cache
+runs/
+optional_gate/runs/
+.ultralytics/
+/yolo11*.pt
+/yolo26*.pt

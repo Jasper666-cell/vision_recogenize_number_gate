@@ -1,0 +1,7 @@
+train: datasets/gates/images/train
+val: datasets/gates/images/val
+test: datasets/gates/images/test
+
+nc: 1
+names:
+  0: "gate"
